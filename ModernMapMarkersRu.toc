@@ -1,0 +1,10 @@
+## Interface: 11200
+## Title: |cff7fff7fModern|cffffffffMapMarkers [|cff3fcf26RUS|r]
+## Author: Path Of Denchik
+## Contributors: Path Of Denchik
+## Notes: Русификатор ModernMapMarkers для OctoWow
+## Version: GIT
+## Dependencies: ModernMapMarkers
+## SavedVariables: ModernMapMakers_Ru
+
+ModernMapMarkersRu.lua
