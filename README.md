@@ -1,4 +1,4 @@
-# ModernMapMarkersRuNeyMey (OctoWow)
+# ModernMapMarkersRu (OctoWow)
 Данный аддон - расширение для [ModernMapMarkers](https://github.com/tilare/ModernMapMarkers). Для запуска данного мода требуется последняя версия [ModernMapMarkers](https://github.com/tilare/ModernMapMarkers).
 
 *Данная модификация не переводит название подземелий рейдов и боссов, но распологает метки на карте.*
