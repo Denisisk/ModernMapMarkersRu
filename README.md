@@ -1,7 +1,7 @@
 # ModernMapMarkersRu (OctoWow)
 Данный аддон - расширение для [ModernMapMarkers](https://github.com/tilare/ModernMapMarkers). Для запуска данного мода требуется последняя версия [ModernMapMarkers](https://github.com/tilare/ModernMapMarkers).
 
-*Данная модификация не переводит название подземелий рейдов и боссов, но распологает метки на карте.*
+*Данная модификация не переводит название подземелий рейдов и боссов, но размещает метки на карте.*
 *Данная модификация была протестирована с руссификатором от NeyMey*
 
 If you wish to contribute, please feel free to send a [Pull Requests](https://github.com/shagu/pfQuest-turtle/pulls).
