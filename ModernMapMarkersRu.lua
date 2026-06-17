@@ -1,4 +1,102 @@
---- Locale_deDE.lua - German Localization for ModernMapMarkers
+--- ModernMapMarkersRu.lua - Russian localization for ModernMapMarkers
+
+local MMMRU_MARKER_LABELS = {
+    -- Tooltip labels
+    ["Level"]    = "Уровень",
+    ["Alliance"] = "Альянс",
+    ["Horde"]    = "Орда",
+    ["Neutral"]  = "Нейтральный",
+
+    -- UI labels
+    ["All Markers"]        = "Все метки",
+    ["Dungeons"]           = "Подземелья",
+    ["Raids"]              = "Рейды",
+    ["World Bosses"]       = "Мировые боссы",
+    ["Transports"]         = "Транспорт",
+    ["Boats"]              = "Корабли",
+    ["Zeppelins"]          = "Дирижабли",
+    ["Trams"]              = "Метро",
+    ["Transport Faction"]  = "Фракция транспорта",
+    ["Show All"]           = "Показать все",
+    ["Filter Markers"]     = "Фильтр меток",
+    ["Find Marker"]        = "Найти метку",
+
+    -- InstanceJournal tooltips
+    ["Left-Click: View Map"] = "ЛКМ: открыть карту",
+    ["Right-Click: Instance Journal"] = "ПКМ: журнал подземелья",
+
+    -- Chat messages
+    ["Dropdown menus hidden."] = "Выпадающие меню скрыты.",
+    ["Dropdown menus shown."] = "Выпадающие меню показаны.",
+
+    -- Dungeons
+    ["Blackfathom Deeps"]                   = "Непроглядная Пучина",
+    -- ["Crescent Grove"]                      = "Mondsichelhain",
+    ["Maraudon"]                            = "Мародон",
+    ["Ragefire Chasm"]                      = "Огненная пропасть",
+    ["Dire Maul"]                           = "Забытый Город",
+    ["Dire Maul - East"]                    = "Забытый Город - Восток",
+    ["Dire Maul - North"]                   = "Забытый Город - Север",
+    ["Dire Maul - West"]                    = "Забытый Город - Запад",
+    ["Razorfen Downs"]                      = "Курганы Иглошкурых",
+    ["Razorfen Kraul"]                      = "Лабиринты Иглошкурых",
+    ["Wailing Caverns"]                     = "Пещеры Стенаний",
+    ["Zul'Farrak"]                          = "Зул'Фаррак",
+    -- ["Black Morass"]                        = "Höhlen der Zeit: Schwarzer Morast",
+    ["Gnomeregan"]                          = "Гномреган",
+    -- ["Stormwrought Ruins"]                  = "Ruine von Sturmschmied",
+    -- ["Stormwrought Ruins - Back Entrance"]  = "Ruine von Sturmschmied - Hintereingang",
+    ["Blackrock Depths"]                    = "Глубины Черной горы",
+    -- ["Hateforge Quarry"]                    = "Hassschmieden Steinbruch",
+    ["Lower Blackrock Spire"]               = "Нижняя Часть Вершины Черной Горы",
+    ["Upper Blackrock Spire"]               = "Верхняя Часть Вершины Черной горы",
+    -- ["Karazhan Crypt"]                      = "Karazhan Krypta",
+    ["Scarlet Monastery"]                   = "Монастырь Алого ордена",
+    ["Scarlet Monastery - Armory"]          = "Монастырь Алого ордена - Оружейная",
+    ["Scarlet Monastery - Cathedral"]       = "Монастырь Алого ордена - Кафедральный Собор",
+    ["Scarlet Monastery - Graveyard"]       = "Монастырь Алого ордена - Кладбище",
+    ["Scarlet Monastery - Library"]         = "Монастырь Алого ордена - Библиотека",
+    ["Scholomance"]                         = "Некроситет",
+    ["Shadowfang Keep"]                     = "Крепость Темного Клыка",
+    ["Stratholme"]                          = "Стратхольм",
+    ["Stratholme - Back Gate"]              = "Стратхольм - Черный Вход",
+    ["The Deadmines"]                       = "Мертвые Копи",
+    ["The Stockade"]                        = "Тюрьма Штормграда",
+    -- ["Stormwind Vault"]                     = "Tresor von Sturmwind",
+    -- ["Stormwind Vault - Horde Entrance"]    = "Tresor von Sturmwind - Horde-Eingang",
+    -- ["Gilneas City"]                        = "Stadt von Gilneas",
+    ["The Sunken Temple"]                   = "Затонувший храм",
+    -- ["Dragonmaw Retreat"]                   = "Zuflucht des Drachenmals",
+    ["Uldaman"]                             = "Ульдаман",
+    ["Uldaman - Main Entrance"]             = "Ульдаман - Основной Вход",
+    ["Uldaman - Back Entrance"]             = "Ульдаман - Черный вход",
+    -- ["Frostmane Hollow"]                    = "Frostmane Hollow",
+    -- ["Windhorn Canyon"]                     = "Schlucht der heulenden Winde",
+
+    -- Raids
+    ["Onyxia's Lair"]          = "Логово Ониксии",
+    -- ["Emerald Sanctum"]        = "Smaragdsanktum",
+    ["Ruins of Ahn'Qiraj"]     = "Руины Ан'Киража",
+    ["Temple of Ahn'Qiraj"]    = "Храм Ан'Киража",
+    ["Blackwing Lair"]         = "Логово Крыла Тьмы",
+    ["Molten Core"]            = "Огненные Недра",
+    -- ["Lower Karazhan Halls"]   = "Untere Hallen von Karazhan",
+    -- ["Tower of Karazhan"]      = "Turm von Karazhan",
+    ["Naxxramas"]              = "Наксрамас",
+    ["Zul'Gurub"]              = "Зул'Гуруб",
+    -- ["Timbermaw Hold"]         = "Holzschlundfeste",
+}
+
+ModernMapMarkers_Locale:RegisterMarkers("ruRU", MMMRU_MARKER_LABELS)
+
+ModernMapMarkersRu_UI_PARAMS = {
+    findPanelWidth = 300,
+    findPanelPadding = 8,
+    findButtonHeight = 20,
+    findButtonSpacing = 2,
+    findRowHeight = 16,
+    findMaxVisibleRows = 12,
+}
 
 ModernMapMarkers_Locale:RegisterZones("ruRU", {
     -- Continent names

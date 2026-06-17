@@ -8,3 +8,4 @@
 ## SavedVariables: ModernMapMakers_Ru
 
 ModernMapMarkersRu.lua
+ModernMapMarkersRu_UI.lua
